@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.1 Python/3.11.6
+Content-Type: text/html; charset=utf-8
+Content-Length: 525
+Set-Cookie: session=u-7781; HttpOnly; Secure; SameSite=Lax
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Account — Northwind Outfitters</title></head><body>
+<header><h1>Northwind Outfitters</h1><nav><a href="/">Home</a> · <a href="/products">Products</a> · <a href="/search">Search</a> · <a href="/account">Account</a></nav></header>
+<main>
+<h2>Your account</h2><p>Signed in as guest.</p><form><label>Display name <input name="name"></label></form>
+</main>
+<footer><small>© 2026 Northwind Outfitters — synthetic demo target</small></footer></body></html>

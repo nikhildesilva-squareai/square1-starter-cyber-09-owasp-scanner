@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.1 Python/3.11.6
+Content-Type: text/html; charset=utf-8
+Content-Length: 584
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Set-Cookie: session=abc123; HttpOnly; Secure; SameSite=Lax
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Home — Northwind Outfitters</title></head><body>
+<header><h1>Northwind Outfitters</h1><nav><a href="/">Home</a> · <a href="/products">Products</a> · <a href="/search">Search</a> · <a href="/account">Account</a></nav></header>
+<main>
+<p>Welcome to Northwind Outfitters. Gear for every trail.</p><ul><li><a href="/products">Browse products</a></li><li><a href="/search">Search the catalogue</a></li></ul>
+</main>
+<footer><small>© 2026 Northwind Outfitters — synthetic demo target</small></footer></body></html>

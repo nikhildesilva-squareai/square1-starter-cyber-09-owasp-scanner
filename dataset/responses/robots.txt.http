@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.1 Python/3.11.6
+Content-Length: 52
+Content-Type: text/plain; charset=utf-8
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+
+User-agent: *
+Disallow: /account
+Disallow: /uploads

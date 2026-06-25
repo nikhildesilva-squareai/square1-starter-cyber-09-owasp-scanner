@@ -1,0 +1,19 @@
+HTTP/1.1 500 INTERNAL SERVER ERROR
+Server: Werkzeug/3.0.1 Python/3.11.6
+Content-Type: text/html; charset=utf-8
+Content-Length: 601
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Error — Northwind Outfitters</title></head><body>
+<header><h1>Northwind Outfitters</h1><nav><a href="/">Home</a> · <a href="/products">Products</a> · <a href="/search">Search</a> · <a href="/account">Account</a></nav></header>
+<main>
+<h2>Internal Server Error</h2><pre>sqlite3.OperationalError: near "'": syntax error
+SELECT * FROM products WHERE id = 99' LIMIT 1;
+  File "/srv/app/db.py", line 42, in get_product</pre>
+</main>
+<footer><small>© 2026 Northwind Outfitters — synthetic demo target</small></footer></body></html>

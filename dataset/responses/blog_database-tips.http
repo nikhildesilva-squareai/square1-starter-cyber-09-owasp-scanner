@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.1 Python/3.11.6
+Content-Type: text/html; charset=utf-8
+Content-Length: 574
+Content-Security-Policy: default-src 'self'; object-src 'none'
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Blog — Northwind Outfitters</title></head><body>
+<header><h1>Northwind Outfitters</h1><nav><a href="/">Home</a> · <a href="/products">Products</a> · <a href="/search">Search</a> · <a href="/account">Account</a></nav></header>
+<main>
+<h2>Five tips for a faster SQL database</h2><p>An error budget helps teams reason about reliability. We index the right columns and avoid N+1 query errors.</p>
+</main>
+<footer><small>© 2026 Northwind Outfitters — synthetic demo target</small></footer></body></html>

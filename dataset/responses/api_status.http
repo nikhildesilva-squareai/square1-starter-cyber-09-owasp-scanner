@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Server: Werkzeug/3.0.1 Python/3.11.6
+Content-Length: 55
+Content-Type: application/json; charset=utf-8
+
+{"status": "ok", "version": "1.4.2", "uptime_s": 90210}
